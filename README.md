@@ -1,5 +1,7 @@
 # AI Note — Versatile AI Note
 
+![AI Note logo](assets/logo.webp)
+
 > Offline-first notes, reminders, and a local AI assistant. English and Persian. Free and non-commercial.
 
 **AI Note** is an Android app for people who want their notes to stay on their own phone: fast capture, block-based notes, Jalali dates, per-note alarms, and an AI assistant that runs on-device when possible.
@@ -19,6 +21,19 @@ Kotlin + Jetpack Compose + Material 3, Room with FTS4 search, llama.cpp for loca
 ## Status
 
 Pre-release. The first public release is being prepared; the source code is currently private while the release is prepared. This repository is the public introduction to the project.
+
+## Screenshots
+
+![Notes, private and smart](assets/screenshot-notes.png)
+![Groups and pinning](assets/screenshot-groups.jpg)
+![Jalali alarms](assets/screenshot-jalali.jpg)
+
+## Docs
+
+- [Features](docs/FEATURES.md) — everything the app does
+- [Architecture](docs/ARCHITECTURE.md) — how it is built, with diagrams
+- [Roadmap](docs/ROADMAP.md) — what is done, what is next
+- [FAQ](docs/FAQ.md) — questions and answers
 
 ## Links
 
