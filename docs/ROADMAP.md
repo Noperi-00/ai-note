@@ -17,4 +17,13 @@ AI Note is pre-release. The plan, in phases:
 - **Widgets** — home-screen note widgets and a Quick Settings tile.
 - **Polish** — automated tests, exercised release (R8) build, accessibility pass.
 
+### Planned next
+
+- **Automated tests for the database and alarms** — instrumented tests for Room migrations, FTS4 search, and exact-alarm scheduling and recovery after reboot.
+- **Faster local models on weak phones** — further optimisation of on-device GGUF execution (thread caps, KV-cache budgets, quantisation) tuned per device tier.
+- **Database corruption recovery** — automatic detection, backup-restore prompts and a repair path, so notes are never lost if the database is damaged.
+- **Security testing of backup & keys** — an independent review of the encrypted ZIP backup and Keystore key management.
+- **Published model benchmarks** — measured tokens/sec, RAM and latency of the recommended local models on real phones, published alongside the model list.
+- **AI Orchestrator & API docs** — precise documentation of the provider API, fallback chains and the orchestrator's routing rules.
+
 Ideas are tracked in the open; the app stays free and non-commercial.
